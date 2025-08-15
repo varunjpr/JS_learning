@@ -1,0 +1,57 @@
+what is js
+avaScript, created by Brendan Eich in 1995, is one of the most widely used web development languages. It was designed to build dynamic web pages at first. A script is a JS program that may be added to the HTML of any web page. When the page loads, these scripts execute automatically.
+
+A language that was originally designed to build dynamic web pages may now be run on the server and on almost any device that has the JavaScript Engine installed.
+
+What are the different data types present in javascript?
+
+primitive types - string,boolean,num,bigint,undefined,null
+non primitive types - obj
+
+hoisting - Hoisting: Mechanism in JS where the variable declarations are moved to the top of the scope before execution. Therefore it is possible to call a function before initializing it.
+
+Implicit Type Coercion in javascript
+
+Implicit type coercion in javascript is the automatic conversion of value from one data type to another. It takes place when the operands of an expression are of different data types.
+
+var x = 3;
+var y = "3";
+x + y // Returns "33" 
+Example 2:
+
+var x = 24;
+var y = "Hello";
+x + y   // Returns "24Hello"; 
+
+. Is javascript a statically typed or a dynamically typed language?
+
+JavaScript is a dynamically typed language. In a dynamically typed language, the type of a variable is checked during run-time in contrast to a statically typed language, where the type of a variable is checked during compile-time.
+
+see pic in jsinterviewbit to understand https://www.interviewbit.com/javascript-interview-questions/
+
+What is NaN property in JavaScript?
+NaN property represents the “Not-a-Number” value. It indicates a value that is not a legal number.
+
+typeof of NaN will return a Number.
+
+To check if a value is NaN, we use the isNaN() function,
+
+Note- isNaN() function converts the given value to a Number type, and then equates to NaN.
+isNaN("Hello")  // Returns true
+isNaN(345)   // Returns false
+isNaN('1')  // Returns false, since '1' is converted to Number type which results in 0 ( a number) 
+
+pass by value ,pass by reference
+https://www.interviewbit.com/javascript-interview-questions/
+
+What is an Immediately Invoked Function in JavaScript?
+https://www.interviewbit.com/javascript-interview-questions/
+
+What is the use of a constructor function in javascript?
+Constructor functions are used to create objects in javascript.
+
+When do we use constructor functions?
+
+If we want to create multiple objects having similar properties and methods, constructor functions are used.
+
+

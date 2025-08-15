@@ -1,0 +1,50 @@
+Subresource Integrity (SRI) is a security feature that ensures the integrity of external resources 
+(such as JavaScript or CSS files) loaded by a web page.
+ It helps prevent attacks where an attacker modifies or replaces these resources with malicious 
+ versions, such as in a supply chain attack or man-in-the-middle (MITM) attack.
+
+ Hash Generation:
+
+The website owner generates a cryptographic hash (e.g., SHA-256, SHA-384, or SHA-512) of the external resource's content.
+
+Example: sha384-abc123...
+
+Integrity Attribute:
+
+The hash is added to the <script> or <link> tag using the integrity attribute.
+
+Example:
+
+html
+Copy
+<script src="https://example.com/script.js"
+        integrity="sha384-abc123..."
+        crossorigin="anonymous"></script>
+Run HTML
+Browser Verification:
+
+When the browser loads the resource, it computes the hash of the downloaded file and compares it to the hash in the integrity attribute.
+
+If the hashes match, the resource is executed or applied.
+
+If the hashes do not match, the browser blocks the resource and throws an error.
+
+
+
+
+Prevents Tampering: Ensures that the resource has not been altered by an attacker.
+
+Protects Against CDN Compromise: Even if the Content Delivery Network (CDN) hosting the resource is compromised, the browser will reject malicious files.
+
+Mitigates Supply Chain Attacks: Ensures that third-party libraries or resources have not been tampered with.
+
+versions includes in url in thirdparty linK so any content update inside version maintained
+
+we can checK hash of website by pasting script url in sri hash generator.com
+
+
+Limitations of SRI:
+Dynamic Resources: SRI is not suitable for resources that change frequently, as the hash would need to be updated each time.
+
+First-Party Resources: SRI is most useful for third-party resources. First-party resources can be protected using other methods like HTTPS and proper server security.
+

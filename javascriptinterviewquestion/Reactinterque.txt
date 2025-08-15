@@ -1,0 +1,109 @@
+what is react
+
+React is a JavaScript library for building user interfaces (UIs) on the web.
+React is a declarative, component based library(a set of pre-made, tested, and well-documented
+UI components that can be easily reused across the user interface of a product.) that allows developers to build reusable
+UI components and It follows the Virtual DOM (Document Object Model) approach, which optimizes
+rendering performance by minimizing DOM updates.
+React is fast and works well with other tools and libraries.
+
+Components: These are reusable blocks of code that return HTML.
+JSX: It stands for JavaScript and XML and allows you to write HTML in React.
+Props and State: props are like function parameters and State is similar to variables.
+Context: This allows data to be passed through components as props in a hierarchy.
+Virtual DOM: It is a lightweight copy of the actual DOM which makes DOM manipulation easier.
+
+The Model-View-Controller (MVC) framework is an architectural/design pattern that
+ separates an application into three main logical components Model, View, and Controller.
+ Each architectural component is built to handle specific development aspects of an application.
+ It isolates the business, logic, and presentation layer from each other
+
+Explain props and state in React with differences
+Props are used to pass data from one component to another.
+The state is local data storage that is local to the component only and cannot
+be passed to other components.
+
+What is virtualdom
+React JS Virtual DOM is an in-memory representation of the DOM. DOM refers to the Document
+Object Model that represents the content of XML or HTML documents as a tree structure
+so that the programs can be read,
+accessed and changed in the document structure, style, and content.
+
+Disadvantages of real DOM :
+Every time the DOM gets updated, the updated element and its children have to be rendered again to
+ update the UI of our page. For this, each time there is a component update,
+ the DOM needs to be updated and the UI components have to be re-rendered.
+
+ whenever there is a change in the state of any element, a new Virtual DOM tree is created.
+  This new Virtual DOM tree is then compared with the previous Virtual DOM tree and
+  make a note of the changes. After this, it finds the best possible ways to make these changes
+  to the real DOM.
+  Now only the updated elements will get rendered on the page again.
+
+ This process of comparing the current Virtual DOM tree with the previous one is known as ‘diffing’.
+ Once React finds out what exactly has changed then it updates those objects only, 
+ on real DOM
+
+
+JSX is basically a syntax extension of regular JavaScript and is used to create React elements. 
+These elements are then rendered to the React DOM. All the React components are written in JSX.
+ To embed any JavaScript expression in a piece of code written in JSX 
+we will have to wrap that expression in curly braces {}. 
+
+
+In general, browsers are not capable of reading JSX and only can read pure JavaScript. 
+The web browsers read JSX with the help of a transpiler.
+ Transpilers are used to convert JSX into JavaScript. The transpiler used is called Babel
+
+ A “key” is a special string attribute you need to include when creating lists of elements in React.
+  Keys are used in React to identify which items in the list are changed, updated, or deleted. 
+  In other words, we can say that keys are used to give an identity to the elements in the lists.
+
+
+
+
+  useeffect - useeffect (component did mount)
+
+  used to perform sideeffects in your applications
+
+  sideeffects - things happening as a consequence of something else
+
+dependenct array - tells whatit should listen and react too
+
+cleanup = whenerver dependeny array changes  it destroy itself run cleanup func then execute code
+x(componentwillunmount)
+
+useref=
+ref allow u make updates and read updated value without rerender 
+it doesnt  cause rerender
+
+memo
+memo is a hook use for performance reasons what it does it wrapsa component and it intercept render
+of the component if props are different from one render to another
+
+
+usecallback
+every functions are different in every renders
+
+it wraps the function and return new func as memoised(frozen)identitcal across render
+
+
+use imperative
+it is a hook it is build to allow you to expose different functionalities to parent throughref
+
+
+usetransition
+its a hook tells react some updates in ui are nt priority which does nt imp thn others ..it can be interfere and update the priority
+
+usedefferedvalue
+it lags behind its nt gurantee to update every single render but eventually in the end it always catchup
+it should be boolen,string,num primitive type bcz every render objects are different
+
+const deffq = usedeffvalue(query)
+text={query}
+
+
+uselayouteffect - it is same as useeffect but it is syncronous
+
+
+usememo - its a hook it memoize a value and return a samevalue until dependancy array changes

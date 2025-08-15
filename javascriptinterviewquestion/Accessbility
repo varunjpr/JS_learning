@@ -1,0 +1,15 @@
+//label for="name" and input id="name" shld be equal so when i click on label name it highilight input
+
+//aria-label
+//if we have scenario that it doesnt have label we can use aria-label which will act as a label for screenreaders
+
+//aria-labelledby
+//points to another elemnt id which contains label text we can use this if the label name  rendered in dom
+//aria-labelledby = "profilesettings" for div id="profilesettings" for screed reader it tell this is section for profilesettings
+
+//aria-live
+// for dynamically adding content ex toast msg after submit or showing result after submit we have to show aria-live
+//it haas 3 option out,assertive,polite it tells how to announce screen readers
+
+//contrast shld be clear for colorblind
+//it should always satisfy AA,AAA

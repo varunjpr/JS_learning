@@ -1,0 +1,13 @@
+
+Benifits of https secure communication
+
+1)Data Encryption client (TLS)-> serevr data encryption when someone try to get info they cnt get actual values
+2)Authentication(SSL&TLS) - certificate used for communication by certificate authority
+3)dATA iNTEGRITY (MAC)- it uses checKsum or encryption to validate if data is tampered
+4)protection againts phising  - DUPLICATE website with http big company uses https 
+5-data privacy - you cant see what happen to c->S communication
+6-compilance with Security - for payment or other standards we need to have https mandates
+7-trust and reputaions - trust 
+8-search engine ranKing - 
+9-protection against browser warning
+10-faster website loading- (http2)

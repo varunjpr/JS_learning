@@ -1,0 +1,24 @@
+Server-Side Request Forgery (SSRF) is a web security vulnerability where an attacker 
+tricks a server into making requests 
+to unintended locations, potentially accessing internal resources or sensitive data. 
+
+
+
+-unvalidated user input
+
+-lacK of whitelisting- when req reach to serever validate what are the domain it can reach access 
+vailidate that(example set allowed domain Kind of vaildation)
+
+Disable Unused Protocols: Block protocols like file:// or ftp://.
+
+
+
+-insufficient access control
+
+create policy what all can access databases, what are allowed or nt
+use library for first level or basic ssrf protection ex node-fetch..
+
+
+-xml external entity attack
+
+user input with malacious xml to get system files or files...when server deserilize it malacious file boom

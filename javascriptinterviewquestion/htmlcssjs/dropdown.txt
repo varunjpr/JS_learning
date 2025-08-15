@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <div class="dropdown">
+      <button class="dropdown-btn">Dropdown Menu</button>
+      <div class="dropdown-content hide">
+        <a href="">Option1</a>
+        <a href="">Option2</a>
+        <a href="">Option3</a>
+        <a href="">Option4</a>
+      </div>
+    </div>
+    <script src="src/script.js"></script>
+  </body>
+</html>
+
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  const dropdownbtn = document.querySelector('.dropdown-btn');
+  const dropdowncontent = document.querySelector('.dropdown-content');
+  dropdownbtn.addEventListener('click', function () {
+    dropdowncontent.classList.toggle('hide');
+  });
+  document.addEventListener('click', function (event) {
+    if (!event.target.closest('.dropdown')) {
+      dropdowncontent.classList.add('hide');
+    }
+  });
+});
+
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 20px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-btn {
+  background: #4caf50;
+  padding: 12px 20px;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 20px;
+  width: 140px;
+  justify-content: center;
+  align-items: center;
+  /*background-color: aqua;*/
+}
+.dropdown-content.hide {
+  display: none;
+}
+.dropdown-content a {
+  margin-top: 5px;
+  text-decoration: none;
+}

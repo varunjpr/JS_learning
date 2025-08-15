@@ -1,0 +1,44 @@
+let us see what happens when code runs in v8 engine
+
+
+step1: when u give a code to v8 engine its starts with parsing
+In parsing has its stages
+1.lexical analysis(toKenization) - the code u gave broKen down into toKens(it dnt read the code line by line it read thecode
+toKen by toKen liKe var as one toKen = asone toKen)
+2.syntax analysis - ToKen converts into abstract syntax  tree
+x=4
+in AST tree it has decleration obj ,identifier is variable name(x),label-label is var value(4)
+
+step2: Interpretor(just in time)
+name of Interpretor is ignition
+-convert your code into byte code
+-after convert it executes
+
+name of the compiler is turbofan
+in Interpretor ignition if it sees some function runs multiple times used lot  it gives to compiler turbofan this method called Hot
+-Turbofan compiler converts to optimistic machine code to run faster
+-then its executed
+
+another thing when turbofan convert to optimistic machine code it makes assumptions
+suppoes if u have susm(a,b) which used many times turbo fan converts to optimistic and a,b set as number(3,4) since we given number 
+now if we give string('2','3') it checK that it optimistic for number but its string so it deoptimise and send transport the byte code
+
+there are many things wrK inline caching,copy eusion
+
+while Interpretor nd complier communication it garbage collector wrKs behind it and its name is orinico,oilpan(marK and sweep algo)
+
+/----about( Interpretor and compiler
+Two types of languages Interpretor languages vs compiler languages
+Interpretor
+-it reads a code line by line
+-fast intial execution
+
+compiler-
+- first it converts whole code to machinecode thn its executed
+-initially heavy later fast
+
+but js use both Interpretor and compiler
+compilation method kNOWN AS JIT compilation(just in time))---/
+
+
+

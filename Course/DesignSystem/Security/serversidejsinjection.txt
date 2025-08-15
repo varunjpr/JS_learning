@@ -1,0 +1,22 @@
+-inadequate input validation
+directly using userinput in db query avoid that
+
+-direct execution of user provided code
+
+-using dangerous code practice function
+ddos attack 
+const userip = {data:....+a.repeat(120000000)}
+when u parse it may maKE server hang ui consume huge memory phase
+
+-insecure deserilization
+parsing json liKE buffer data it may be some vulnerabilities
+
+mitigation
+
+--vailidate with regex user input
+
+- dnt directly use user provided code liKE eval
+
+--dnt use new function in user provided code
+
+--while parse use vaildation

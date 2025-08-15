@@ -1,0 +1,14 @@
+-use fraworK library -comman malicous activity it handles frameworK
+-whitelist validation - what data u get from the user and wat or the input and Keys are validate data
+-Regular expressions - 
+-escape use input - scape the user input liKe encode and decode
+-parameterized url -  taKe care of param user input
+-validate data type - what input and data tyoe validate
+-Length and size checK - ddos att use large data send to corrupt users machine so we need to use Length and size
+-images and files - taKE care of extension
+-add client side validation
+-Error handling -  global expection
+-security headers
+-Regular updates & patch - dependency and library
+-Securit audit
+-Avoid Third party library 

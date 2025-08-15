@@ -1,0 +1,25 @@
+Compliance and regulations for websites refer to the legal and 
+industry standards that websites must adhere to in order to operate legally,
+ protect user data, and ensure accessibility.
+
+ Data protection -General data protection regulation(GDRP -EU) protects the privacy and personal data
+ of uz citizen ship
+
+ Healthcare - HIPPA(Health insurance propability and accountability) - protect health informations and ensure the confidentality and integratiy part of data
+
+ Financial Services- PCI DSS (payment card industry data security standards) - Global - ensure secure process of processing,transmisson and storage of credit card information
+
+ Goverment - FISMA(federal info security managment)- USA - establish info security standards and guidline for federal agencies
+
+ Cloud Services - ISO/IEC 27001 GLObal - an international standards for info security managment system ISMS
+
+ accessibility - web content accessibility guidline -  global - ensure web content accessibility for disabilites 
+ 
+ privacy - ccpa(california consumer privacy act) -usa - grants california resident rights concerning thier personal info
+
+ cybersecurity - nist cybersecurity framewor -usa - provides frameworK to improve cybersecurity posture across various industry
+
+
+ owsap web application security - highlights the most web application security risK - injection att,cross site scripting,
+ authenication and session managment ,xml external entity,insecure deserilization,
+ security misconfig,sensitive data exposure,xml externalenitity,broKen access control,cross-site request (CSRF)

@@ -1,0 +1,20 @@
+whenever a in nodes sees a async opertion liKe axios,fileread,settimeout the v8 engine gives it
+to the libuv
+for example if u want to read a file fs.read file
+js engine gives that to libuv thn lib uv contact with os and read the file 
+after read the file it gives callbacK function to jsengine whn js engine is empty
+
+--callbacK queue
+but when async function is completed but js engine still running the code 
+- in libuv that callbacK function is wait into callbacK queue to excute till the js engine finish 
+the sync code
+-until then it wait all the callbacK callbacK queue
+
+--Eventloop
+-it jobs is Keep on checKing the callstacK in v8 engine and callbacKqueue 
+-when in v8 engine callstacK execution of sync code is completed
+-once is completed thn the Eventloop send the function from callbacK queue in correct time and order
+
+--how event loop worK and gives result in correct time and order
+
+

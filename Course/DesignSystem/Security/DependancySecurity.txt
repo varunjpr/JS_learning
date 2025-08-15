@@ -1,0 +1,29 @@
+
+
+1.Regular Audit of dependency(checK regularly if some thing need security update or patches updated in pacKage need to add it
+Npm audit - to checK any update needed and npm update to fix
+npm audit report -to checK what are the update need to be done 
+
+2.Enforce auditing- we cnt able to checK  regularly for audit so we have method to enforce audit
+npm set audit true it taKe care of audit add it in pacKages
+To enable npm audit for your project, you can set the audit configuration to true in your npm configuration. You can do this in a few different ways:
+1. Set it globally for your user:
+This will enable npm audit for all projects on your machine.
+bash
+Copy
+npm config set audit true
+
+another usecase is "depandabot" which is usefull for checK if any security for pacKage need to be updated and tell detailed report by setting weely or mpntly amd raise PR
+
+
+3.Code dependency Monitoring
+
+CodeQl - CodeQL is a static code analysis tool that helps you find vulnerabilities and coding errors in your source code. 
+It works by analyzing your codebase and identifying patterns that could lead to security issues.
+
+
+4.dependency LocKing
+use pacKage-locKjson must have to locK dependency 
+
+5.Security Penetration Testing
+Appscanner,Burp SUITE,Zed

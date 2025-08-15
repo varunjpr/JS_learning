@@ -1,0 +1,113 @@
+nextjs
+
+1[id] - dynamic route 
+
+2access dynamic route params.id
+
+3[...slug] - all segment /dynamic/dynamic....
+
+4not-found.js at app directory - for not found file ui
+
+5not found folder level dynamic route
+import{notfound} from "next/navigation"
+if(params.id > 1000){notfound()}
+
+6. we can use notfound.js in folder lvl
+
+7. private folder - it doesn't count in routes hirrearchy folder should start with _name
+
+8. (folder name) - this route folder is excluded but under the folder and files takes as route it usefull for organizing folder
+
+9. (folder name) inside layout.js - is acts as a layout for sub files and folders(this route group share the layout)
+
+10 meta data - should written in page(it defines to particular page) or layout(it applies to all pages in layout) if both as same property page.js metadata property ovwerwrite layout (default,template,absolute)
+
+11 . linkcomponentfornavigation - <link href='/blog' replace /> it replace current history state instead of url modification so when you goto blog click back button it goes to home page instead of dashboard
+
+12. to get active link in next js const pathname = usepathname()
+
+13. to navigate to page programmatically const router = useRouter(),router.push("/") // router.replace("/") // router.back() (to go back of the page) // router.forward() to navigate forward page
+
+14. if we use state in layout page it nt refreshed every navigation of page the layout state kept untoched preserved so if we need to refresh for every navigation of children we use template.js
+
+15. template.js wraps child layout..whenerver page navigate a new instance ofthe component mounted...we can use both template.js and layout js ...layout.js->template.js->children
+
+16. loading.tsx to handle loading of navigation
+
+17.error.js- it throws error if page code is failed ..it shows erroring specific segment so other components can be shown
+
+18. to recover from error or need to be refresh only segment (error,reset) add button in error.js when they click run reset() it will referesh the segment...for reset we need to convert the page.js into "useclient" bcz of adding button reset() and from client side
+
+19. error.js bubleup up to the closest parent errorboundary( if error.js mentioned in parent route if the nested shows error it shows error and nt shows parent component but if error.js in nested only nested shows error so we need to mention error.js i granuler way )
+
+20.error.js will not handle layout.js errors same segment due to hirrerachy - layout->template->error->loading->notfound->page,js ...... so always have error in root of the folder to handle layout errors
+
+21. parallel routes are advance mechanism that allows for the simentaneous rendring of multiple pages within same layout(same as component compostition but with benfits)
+
+parallel routes in nextjs define feature known as slots..to define slots we use @folder each slots then passed as props to layout.js(same asimporting a component and importing into layout instead of that we get from layout props)
+
+each parallel routes as separate error handling and loading(benfits)
+
+dashboard -> @notification(page.js,loading.js,error.js) -> @revenure(page.js,loading.js,error.js)
+
+22. intercepting route (.)filename - to match the segment same level if we go through link intercept page shows if we reload it shows correct page
+
+to define (.)filename one segment above use two dot(..)filename  2lvl above (..)(..) (...) for root category
+
+23 parallel intercepting routes (..)photo-feed/[id] we can use  like tat
+
+
+24 route handlers - same as page route which the routes in app folder instead of page we need to add route.js
+
+export async function GET(){ //it should be method name http verbs
+return new Response('hello') //Response.json(comments)
+}
+
+25 dynamic api route - to get the dynamic route value from api we need to use [id] like we used for page route
+to get params from api we need to use 2nd argument in api
+
+function GET(req,{params}){
+    console.log(params,'d')
+}
+
+26patch - act as both get and post
+
+
+27query parameters -
+ const searchparams =  request.nextUrl.searchParams
+ const query = SearchParams.get('query')
+
+ 28. redirect - redirect('/comments')
+
+ 29. const requestheaders = new Headers(req.headers)
+ reqheaders.get('authorization')
+
+ 29 get req is cached by default we need to use force-dynamic
+
+ 30 middleware in nxtjs is a powerfull feature that offer robust way to intercept and control the flow of req and res within your applications
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+videos to watch 28,29

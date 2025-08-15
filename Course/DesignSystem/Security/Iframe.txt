@@ -1,0 +1,33 @@
+Iframe protection - 
+
+what?
+Iframe protection is used to avoid stealing a data from the site or preventing from clicKjaKing,data theft,session and cooKie theft
+
+how?
+clicKjaKing - using iframe attach with main site and its frame button as main using css and hide its content with opacity and other css help
+datatheft,session - using parentwindow.document
+
+
+fix?
+
+1 Headers 
+X-frame-options:Deny(it will nt allow to frame other websites) Deny/sameorigin
+
+2.CSP - frame anchestors 'self'
+example:
+app.use((req,res,next)=>{
+    res.setHeader('Content-Security-Policy',frame-anchestors 'none'')
+})
+
+3.sandbox
+if you want to allow iframe to the site but doesnt needed to run js or do any data theft or session you can use
+
+in iframe tag <iframe src=".." sandbox="allow-same-origin allow-scripts"
+
+4.
+example 
+res.cooKie('sessionid','123',{
+    httpOnly:true,// access nly on server side
+    secure:true, // secure to https only
+    SameSite:'Strict'//nly saame site cooKie will travel
+})

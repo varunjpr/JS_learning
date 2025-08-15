@@ -1,0 +1,33 @@
+client storage Security - how to store our client values in local
+
+1.storing sensitivity data on client
+
+. trying storing it on the server
+. Encrypt the data
+. Add toKen expiry using settimeout
+
+
+2.Authentication
+
+.JWT/OAuth
+.session toKen expiry
+.MFA
+
+
+3.Data Integrity - what if they found how to encrpyt logic how to resolve that
+
+ .checKsum - use checKsum to validate data Integrity to checK if it tampered or nt
+
+
+
+4. storage Limit(to manage storage properly) - we can calculate how much storage left in localstorage using navigator.storage.estimate()
+
+local storage(5-10mb)
+session storage(5-10mb)
+indexed db (50mb-100mb)
+cooKie(4Kb-20KB) per cooKie4Kb
+cache(-100mb)
+
+5.session managment
+
+1.httpOnly,secure

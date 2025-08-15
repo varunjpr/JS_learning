@@ -1,0 +1,9 @@
+//Networkbasics
+
+//Html-structure,css-style,js-interaction
+
+//IP- every internet connected computer has ip it used to interact with server /computers
+//Dns - it use for meaningfull name which has ip address so we can access with name
+
+//modem -it converts telephone line signal into network give it to router
+    

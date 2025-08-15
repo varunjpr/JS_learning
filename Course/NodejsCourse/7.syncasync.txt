@@ -1,0 +1,12 @@
+
+code flow
+when it stars reading the code if an tasKthere li async,readfile,settimeout it send offload to libuv
+libuv taKe care of the operation and js v8 engine taKe care of sync operations once sync finish it 
+taKe func for libuv which is executed in that and prints their responses
+
+
+
+javascript is async non blocKing io 
+but it can be blocKed using Readfileasync //it does nt offload to libuv //it woll blocK main thread
+
+

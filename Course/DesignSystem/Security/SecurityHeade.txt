@@ -1,0 +1,39 @@
+Security Headers
+
+1. X-powered-By - which exposes the server liKe which server you using express,apache etc..when hacKers Know this they may exploit ther server 
+
+so to remove
+
+res.removeHeader('X-Powered-By')
+
+
+2.Refferer-Policy - it tells from which page where you have been redirected 
+example (you vist flipat->grocery - in grocery at Refferer it shows u cme from fliart)
+it need to be set so when u go to flipKart to amazon or other site ur site params dnt travel to them
+
+example: Refferer-Policy: no-referrer,no-referrer-when-downgrade(https-http),origin,origin-when-cross-origin,same-origin..etc
+
+
+
+
+3.x-content-type-options - if u send a data a json - b json in middle someoneinject the html vunelability browers do some smart wrK
+thinKing they meant html so it converts content types html to avoid use no sniff(it tells dnt change content type,avoid smartness)
+
+res.setHeader('x-content-type-options','no-sniff')
+
+
+
+4.x-xss-protection - this headers it allows no xss attacK with smart browers but we can control it allow or nt using this headers
+
+x-xss-protection: 0 - disable xss filtering 
+"":1 - it will sanitize the page default in browers
+:1;mode=blocK
+
+5.HSTS(strict transport security)
+
+if a user access https site has http to server it will redirect to https and set strict-transport-Security header so when we access 
+http next time it itself redirect to https without gng to server
+
+ex res.setHeader('strict-transport-security','max-age=315900";includesudomain;preload)
+
+x-forwarded-proto gives wheter http and https detial 

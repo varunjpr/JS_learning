@@ -1,0 +1,18 @@
+requirement gathering
+
+Create a account
+login
+update a profile
+Feed page-explore
+send connection request
+see our matches
+see the req we have sent/recived
+update your profile
+
+then techstack choosing
+
+
+before coding they do LLD
+
+#db design
+

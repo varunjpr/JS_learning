@@ -1,0 +1,24 @@
+//modules
+in modules when u require a file in another files u cnt use the function in the required file
+
+//modules protects their variable and functions from leaking
+
+//to use we need to explicitly export that
+//module.export = calculatesum()
+const calculate = require(sum.js)
+
+to export mutiple function in a file use objects 
+module.exports = {name,space}
+
+//modules are commonjs modules cjs
+//ES modules mjs 
+
+commonjs modules                                       ES modules mjs  
+
+module.import,require                                  import,exports
+
+js                                                        react
+
+whn require modules it is syncronous                       async operation
+
+nonstrict  demo(if we use x withpout ass itdnt throw err              strict

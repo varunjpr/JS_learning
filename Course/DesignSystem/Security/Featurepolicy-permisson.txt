@@ -1,0 +1,14 @@
+if website use iframe or libray thininKing trust worthy but they accessing geolocation,data
+it can be extension.thirdpartylibrary
+
+
+To avoid that use permisson-policy
+which usefull for a mechanism to allow or deny the use of browser features in a document within iframe
+
+permisson-policy (header name) - directive(what need to applly) <Allowlist>
+example : directive-  fullscreen,microphone,geolocation 
+allowlist - *(everthhing) src or origin
+
+res.setheaders('permisson-policy,geolocation=())(empty allow list nt allow for anything iframe or own site)
+
+permisson-policy.demo site  for learning
